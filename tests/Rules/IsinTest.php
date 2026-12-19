@@ -22,8 +22,15 @@ final class IsinTest extends TestCase
     {
         yield [true, 'US0378331005'];
         yield [true, 'DE0005810055'];
+        yield [true, 'GB00B03MLX29'];
+        yield [true, 'AU0000XVGZA3'];
         yield [false, 'DE0005810058'];
         yield [false, 'ZA9382189201'];
         yield [false, 'x'];
+        yield [false, '0'];
+        yield [false, '18'];
+        yield [false, '000000000000'];
+        yield [false, 'U50378331005'];
+        yield [false, '1234567890123456789012'];
     }
 }
