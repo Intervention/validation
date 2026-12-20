@@ -47,14 +47,14 @@ class Isin extends Luhn
      */
     public function isValid(mixed $value): bool
     {
-        return $this->hasIsinFormat($value) && parent::isValid($this->normalize($value));
+        return $this->isIsinFormat($value) && parent::isValid($this->normalize($value));
     }
 
     /**
      * Determine if the given value has the ISIN format: a two-letter prefix,
      * nine letters or digits and one check digit.
      */
-    private function hasIsinFormat(mixed $value): bool
+    private function isIsinFormat(mixed $value): bool
     {
         return (bool) preg_match("/^[A-Z]{2}[A-Z0-9]{9}[0-9]$/", strval($value));
     }
