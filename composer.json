@@ -27,14 +27,13 @@
         }
     ],
     "require": {
-        "php": "^8.1",
+        "php": "^8.2",
         "ext-mbstring": "*",
-        "illuminate/validation": "^10 || ^11 || ^12 || ^13"
+        "illuminate/validation": "^11 || ^12 || ^13"
     },
     "require-dev": {
-        "phpunit/phpunit": "^10.0 || ^11.0 || ^12.0",
+        "phpunit/phpunit": "^11.0 || ^12.0",
         "phpstan/phpstan": "^2.1",
-        "symfony/uid": "^5.1 || ^6.2 || ^8",
         "intervention/coding-standard": "^1"
     },
     "autoload": {
